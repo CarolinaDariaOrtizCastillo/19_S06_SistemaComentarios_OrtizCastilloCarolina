@@ -1,0 +1,164 @@
+:host {
+    display: block;
+    background-color: #FCF6D9; /* Fondo crema muy claro */
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: auto;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.title {
+    text-align: center;
+    color: #CF4B00; /* Naranja para el título */
+    font-size: 2rem;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* FORMULARIO */
+.form-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(221, 186, 125, 0.3); /* Sombra con tono DDBA7D */
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 2px solid #DDBA7D; /* Borde arena oscuro */
+}
+
+.styled-input, .styled-textarea {
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid #9CC6DB; /* Borde azul suave */
+    background-color: #fff;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.styled-input:focus, .styled-textarea:focus {
+    border: 2px solid #CF4B00; /* Resalte en naranja al escribir */
+}
+
+.btn-submit {
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #CF4B00; /* Botón naranja llamativo */
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.btn-submit:hover {
+    background: #b54200;
+    transform: translateY(-1px);
+}
+
+.msg {
+    color: #CF4B00;
+    font-size: 14px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* CONTADOR */
+.list-header {
+    margin-bottom: 15px;
+    border-bottom: 3px solid #9CC6DB; /* Línea divisoria azul */
+}
+
+.counter {
+    font-size: 16px;
+    color: #555;
+}
+
+.counter span {
+    color: #CF4B00;
+    font-weight: 800;
+}
+
+/* CARDS DE COMENTARIOS */
+.comments-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.comment-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 14px;
+    border-left: 6px solid #9CC6DB; /* Acento lateral azul */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    
+    /* --- AQUÍ ESTÁ LA MAGIA --- */
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    cursor: pointer;
+}
+
+.comment-card:hover {
+    /* Se desplaza hacia arriba y hacia la derecha sutilmente */
+    transform: translateY(-5px) translateX(2px);
+    
+    /* La sombra se vuelve más profunda y difusa para dar efecto de elevación */
+    box-shadow: 0 12px 20px rgba(221, 186, 125, 0.4); 
+    
+    /* Opcional: El borde azul puede resaltar un poco más */
+    border-left-color: #CF4B00; 
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    background: #DDBA7D; /* Fondo de avatar arena */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px; /* Estilo un poco más cuadrado/moderno */
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.user-info h4 {
+    margin: 0;
+    color: #CF4B00; /* Nombre en naranja */
+    font-size: 16px;
+}
+
+.email {
+    font-size: 12px;
+    color: #9CC6DB; /* Email en azul */
+    font-weight: 500;
+}
+
+.card-body p {
+    margin: 0;
+    color: #444;
+    line-height: 1.6;
+}
+
+.card-footer {
+    margin-top: 12px;
+    font-size: 11px;
+    color: #DDBA7D;
+    font-style: italic;
+}

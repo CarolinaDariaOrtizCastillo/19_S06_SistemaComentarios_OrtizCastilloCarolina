@@ -1,0 +1,46 @@
+<div class="container">
+    <h2 class="title">💬 Sistema de Comentarios</h2>
+
+    <div class="form-card">
+        <input [(ngModel)]="nombre" placeholder="Tu nombre" class="styled-input" />
+
+        <textarea [(ngModel)]="comentario" placeholder="Escribe tu comentario..." class="styled-textarea">
+        </textarea>
+
+        <button (click)="enviarComentario()" class="btn-submit" [disabled]="!nombre.trim() || !comentario.trim()">
+            Enviar comentario
+        </button>
+
+        <p class="msg" *ngIf="mensaje">{{ mensaje }}</p>
+    </div>
+
+    <div class="list-header">
+        <p class="counter">Total comentarios: <span>{{ contador }}</span></p>
+    </div>
+
+    <div class="comments-grid">
+        <div class="comment-card" *ngFor="let c of comentarios">
+
+            <div class="card-header">
+                <div class="avatar">
+                    {{ c.name ? c.name.charAt(0).toUpperCase() : '?' }}
+                </div>
+
+                <div class="user-info">
+                    <h4>{{ c.name || 'Usuario Anónimo' }}</h4>
+                    <span class="email">
+                        <i class="icon">📧</i> {{ c.email || 'sin-email@test.com' }}
+                    </span>
+                </div>
+            </div>
+
+            <div class="card-body">
+                <p>{{ c.body }}</p>
+            </div>
+
+            <div class="card-footer" *ngIf="c.fecha">
+                <small>📅 {{ c.fecha }}</small>
+            </div>
+        </div>
+    </div>
+</div>
